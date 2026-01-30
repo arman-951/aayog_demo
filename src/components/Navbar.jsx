@@ -60,7 +60,7 @@ const Navbar = () => {
           onClick={() => scrollToSection("home")}
           className="text-xl font-bold tracking-wide cursor-pointer"
         >
-          AAYOG <span className="text-blue-400">FINANCE</span>
+          AAYOG
         </h1>
 
         <ul className="flex gap-10 items-center font-medium">
@@ -99,18 +99,25 @@ const Navbar = () => {
             {open && (
               <div className="absolute right-0 mt-3 w-44 bg-white text-black rounded-xl shadow-lg overflow-hidden">
                 <Link
-                  to="/branch-login"
+                  to="https://aayogfin.com"
                   className="block px-4 py-3 hover:bg-gray-100 cursor-pointer"
                   onClick={() => setOpen(false)}
                 >
-                  Branch Login
+                  Micro Finance
                 </Link>
                 <Link
-                  to="/admin-login"
+                  to="https://aayogfin.com"
                   className="block px-4 py-3 hover:bg-gray-100 cursor-pointer"
                   onClick={() => setOpen(false)}
                 >
-                  Admin Login
+                  Banking
+                </Link>
+                <Link
+                  to="https://aayogfin.com"
+                  className="block px-4 py-3 hover:bg-gray-100 cursor-pointer"
+                  onClick={() => setOpen(false)}
+                >
+                  Corporate Society
                 </Link>
               </div>
             )}

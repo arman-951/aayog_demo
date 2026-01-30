@@ -1,32 +1,32 @@
 import { ArrowUp, ArrowUpRight } from "lucide-react";
-import service1 from "../assets/service1.jfif";
-import service2 from "../assets/service1.jfif";
-import service3 from "../assets/service1.jfif";
-import service4 from "../assets/service1.jfif";
+import service1 from "../assets/h1.png";
+import service2 from "../assets/h2.png";
+import service3 from "../assets/h1.png";
+import service4 from "../assets/h2.png";
 
 const Services = () => {
   const services = [
     {
-      title: "Aayog Tour and Travels",
-      desc: "Explore the world with us – your journey, our passion.",
+      title: "Personal & Business Loans",
+      desc: "Quick and hassle-free personal and business loans tailored to your financial needs.",
       img: service1,
       bg: "bg-blue-50",
     },
     {
-      title: "Aayog Packers and Movers",
-      desc: "Moving made easy – trusted packers and movers at your service.",
+      title: "Savings & Investment Plans",
+      desc: "Secure your future with smart savings accounts and high-return investment options.",
       img: service2,
       bg: "bg-yellow-50",
     },
     {
-      title: "Luxury Cars and Buses",
-      desc: "Ride in style and comfort with premium cars and bus services.",
+      title: "Digital Banking Services",
+      desc: "Experience seamless digital banking with secure transactions and 24/7 access.",
       img: service3,
       bg: "bg-green-50",
     },
     {
-      title: "Honeymoon Packages",
-      desc: "Celebrate love with unforgettable honeymoon packages.",
+      title: "Insurance & Financial Protection",
+      desc: "Protect what matters most with reliable insurance and financial protection plans.",
       img: service4,
       bg: "bg-pink-50",
     },
@@ -40,7 +40,7 @@ const Services = () => {
           —— Our Services ——
         </p>
         <h2 className="text-4xl font-bold">
-            Explore Sacred Journeys with{" "}
+          Empowering Financial Growth with{" "}
           <span className="text-primary">Aayog Finance</span>
         </h2>
       </div>
